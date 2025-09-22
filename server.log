@@ -1,0 +1,70 @@
+INFO:     Started server process [40841]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+[index_store] Falling back to SQLite at ./kms_index.db
+INFO:     127.0.0.1:49189 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49214 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49225 - "GET /search?q=machine%20learning HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49748 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "GET /search?q=machine%20learning HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49872 - "GET /answer?q=What%20is%20machine%20learning? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50150 - "GET /search?q=machine%20learning HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50151 - "GET /answer?q=What%20is%20machine%20learning? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50203 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50207 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50203 - "GET /search?q=&k=10&sort=score HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:50242 - "GET /search?q=hello&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50273 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50367 - "GET /search?q=security&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50457 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50458 - "GET /search?q=machine%20learning HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50459 - "GET /search?q=docker%20containers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50460 - "GET /search?q=web%20development HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50461 - "GET /search?q=security%20best%20practices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50462 - "GET /search?q=kubernetes%20orchestration HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50463 - "GET /answer?q=What%20is%20machine%20learning? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50464 - "GET /answer?q=How%20do%20Docker%20containers%20work? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50466 - "GET /answer?q=What%20are%20the%20benefits%20of%20cloud%20computing? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51110 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51111 - "GET /search?q=machine%20learning HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51112 - "GET /answer?q=What%20is%20machine%20learning? HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51123 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51130 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51130 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51123 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51130 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51130 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51125 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51130 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51125 - "GET /search?q=&k=10&sort=score HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:51125 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /search?q=kubernetes%20orchestration&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /search?q=kubernetes&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51263 - "GET /search?q=docker&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51363 - "GET /search?q=docker%20containers&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51425 - "GET /search?q=docker&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51425 - "GET /search?q=docker&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51425 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53318 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53318 - "GET /search?q=your-query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53318 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53346 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55523 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55523 - "GET /search?q=&k=10&sort=score HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:55544 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55544 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57054 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57066 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57054 - "GET /search?q=&k=10&sort=score HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:57054 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57054 - "GET /search?q=machine%20learning&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57064 - "GET /search?q=security%20best%20practices&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57119 - "GET /search?q=kubernetes%20orchestration&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57119 - "GET /search?q=python%20programming&k=10&sort=score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57300 - "GET / HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [40841]

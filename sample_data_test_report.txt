@@ -1,0 +1,81 @@
+============================================================
+KMS-GOOGLE-ADK SAMPLE DATA TEST REPORT
+============================================================
+
+📊 PROCESSING SUMMARY
+------------------------------
+Total sample notes: 30
+Successfully processed: 30
+Errors encountered: 0
+Entities extracted: 1580
+Embeddings created: 30
+Graph nodes created: 30
+
+📚 SAMPLE NOTES SUMMARY
+------------------------------
+• Kubernetes Container Orchestration (29 entities, tags: kubernetes, containers, orchestration)
+• Blockchain Technology (25 entities, tags: blockchain, cryptocurrency, decentralization)
+• Data Science Process (25 entities, tags: data-science, analytics, statistics)
+• Git Workflow and Best Practices (37 entities, tags: git, version-control, workflow)
+• Machine Learning Basics (15 entities, tags: machine-learning, ai, tutorial)
+• Python Programming Guide (12 entities, tags: python, programming, tutorial)
+• Cybersecurity Fundamentals (15 entities, tags: security, cybersecurity, privacy)
+• Essential Linux Commands (40 entities, tags: linux, command-line, terminal)
+• API Design Best Practices (50 entities, tags: api, rest, design)
+• JavaScript Modern Development (25 entities, tags: javascript, es6, frontend)
+• Mobile App Development (42 entities, tags: mobile, ios, android)
+• Terraform Infrastructure as Code (66 entities, tags: terraform, iac, infrastructure)
+• SQL Database Management (227 entities, tags: sql, database, mysql)
+• Microservices Architecture (45 entities, tags: microservices, architecture, distributed-systems)
+• Agile Development Methodology (37 entities, tags: agile, scrum, methodology)
+• React Development Guide (35 entities, tags: react, frontend, javascript)
+• Docker Compose Orchestration (38 entities, tags: docker-compose, orchestration, containers)
+• Cloud Computing Fundamentals (30 entities, tags: cloud, aws, gcp)
+• Docker Containerization (53 entities, tags: docker, containers, devops)
+• Web Development Fundamentals (26 entities, tags: web, html, css)
+• Software Testing Strategies (68 entities, tags: testing, quality-assurance, automation)
+• DevOps Practices (27 entities, tags: devops, deployment, automation)
+• Application Monitoring and Observability (119 entities, tags: monitoring, observability, metrics)
+• Node.js Backend Development (46 entities, tags: nodejs, backend, javascript)
+• Artificial Intelligence Overview (48 entities, tags: ai, artificial-intelligence, technology)
+• CI/CD Pipeline Implementation (142 entities, tags: ci-cd, devops, automation)
+• Application Security Best Practices (110 entities, tags: security, cybersecurity, authentication)
+• Database Design Principles (14 entities, tags: database, sql, design)
+• REST API Development (62 entities, tags: rest, api, http)
+• Amazon Web Services (AWS) (72 entities, tags: aws, cloud, amazon)
+
+🔍 SEARCH TESTING SUMMARY
+------------------------------
+• 'machine learning': 5 results found
+• 'docker containers': 5 results found
+• 'web development': 5 results found
+• 'database design': 5 results found
+• 'security best practices': 5 results found
+• 'cloud computing': 5 results found
+• 'python programming': 5 results found
+• 'react components': 5 results found
+• 'kubernetes orchestration': 5 results found
+• 'devops practices': 5 results found
+
+🕸️  KNOWLEDGE GRAPH STATISTICS
+------------------------------
+Total nodes: 30
+Total edges: 0
+Average connections: 0.00
+
+✅ SYSTEM HEALTH
+------------------------------
+Processing success rate: 100.0%
+Search functionality: Working
+Knowledge graph: Populated
+
+💡 RECOMMENDATIONS
+------------------------------
+• Implement linking agent to create graph relationships
+• Consider implementing real embedding models for better semantic search
+• Add more sophisticated entity extraction
+• Implement bi-directional linking between related notes
+
+============================================================
+END OF REPORT
+============================================================
